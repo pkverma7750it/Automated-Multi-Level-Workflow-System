@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Approval Required</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background: #ff9800; color: white; padding: 20px; text-align: center; }
+        .content { padding: 20px; background: #f9f9f9; }
+        .button { display: inline-block; padding: 10px 20px; background: #4CAF50; color: white; text-decoration: none; border-radius: 5px; }
+        .footer { text-align: center; padding: 20px; font-size: 12px; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Approval Required</h1>
+        </div>
+        <div class="content">
+            <h2>Dear <span th:text="${assignee}">User</span>,</h2>
+            <p>A document requires your approval:</p>
+            <p><strong>Task:</strong> <span th:text="${taskName}"></span></p>
+            <p><strong>Document:</strong> <span th:text="${documentName}"></span></p>
+            <p><strong>Amount:</strong> $<span th:text="${amount}"></span></p>
+            <p><strong>Submitted by:</strong> <span th:text="${initiatedBy}"></span></p>
+            <p><strong>Due Date:</strong> <span th:text="${dueDate}"></span></p>
+            <p style="text-align: center;">
+                <a th:href="${approveUrl}" class="button">Approve Now</a>
+            </p>
+        </div>
+        <div class="footer">
+            <p>This is an automated message from the Workflow Approval System.</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,35 @@
+# Compiled files
+*/target/
+target/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs
+*.log
+logs/
+
+# Node modules
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+
+# Docker
+*.pid
+*.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Application specific
+*.db
+*.pid
+.env
+application-local.yml
